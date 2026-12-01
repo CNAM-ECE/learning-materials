@@ -1,11 +1,11 @@
-# Dependencies
-/node_modules
+# Dependencies (Docusaurus site in website/)
+node_modules/
 
 # Production
-/build
+website/build/
 
 # Generated files
-.docusaurus
+.docusaurus/
 .cache-loader
 
 # Misc

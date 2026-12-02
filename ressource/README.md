@@ -16,6 +16,8 @@ Every paragraph that carries an argument receives one margin note, in blue Helve
 
 Reference lists, acknowledgements and author biographies are not annotated.
 
+In `dl-tsn-scheduler.pdf`, two pages are inserted after page 3 ("13 + 2" pages in the table below). The first shows the building blocks of a graph neural network (message, aggregate, update, propagate) and maps them to Eqs. (1)–(4) of Section 3.1. The second shows the gated recurrent unit (GRU) cell of the GGNN and maps its gates to Eqs. (6)–(10). It also notes that the paper's text swaps the names of the reset and update gates. The figures are taken from G. Futia, "Understanding the Building Blocks of Graph Neural Networks (Intro)", *TDS Archive*, and A. Gupta, "All about Gated Recurrent Units (GRUs)", *Medium*; neither page is part of the article.
+
 ## Contents
 
 | File | Article | Pages | Margin notes |
@@ -25,9 +27,9 @@ Reference lists, acknowledgements and author biographies are not annotated.
 | `tsn survey.pdf` | C. Xue, T. Zhang, Y. Zhou, M. Nixon, A. Loveless, S. Han, "Real-Time Scheduling for 802.1Qbv Time-Sensitive Networking (TSN): A Systematic Review and Experimental Study," arXiv:2305.16772, 2023. [arXiv](https://arxiv.org/abs/2305.16772) | 24 | 155 |
 | `desnet vs tsn.pdf` | X. Yang, D. Scholz, M. Helm, "Deterministic Networking (DetNet) vs Time Sensitive Networking (TSN)," Seminar IITM SS 19, TU Munich, 2019. [DOI](https://doi.org/10.2313/NET-2019-10-1_15) | 6 | 53 |
 | `deterministic networking architecture.pdf` | N. Finn, P. Thubert, B. Varga, J. Farkas, *Deterministic Networking Architecture*, RFC 8655, 2019. [RFC Editor](https://www.rfc-editor.org/rfc/rfc8655) | 38 | 170 |
-| `gnn-nc.pdf` | F. Geyer, S. Bondorf, "DeepTMA: Predicting Effective Contention Models for Network Calculus using Graph Neural Networks," IEEE INFOCOM, 2019. [arXiv](https://arxiv.org/abs/1911.10522) | 9 | 65 |
-| `dl-tsn-scheduler.pdf` | F. Geyer, S. Bondorf, "Graph-based Deep Learning for Fast and Tight Network Calculus Analyses," *IEEE Transactions on Network Science and Engineering*, 2021. [Preprint](https://www.net.in.tum.de/fileadmin/bibtex/publications/papers/geyer2020tnse-preprint.pdf) | 13 | 87 |
-| `rl-tsn-scheduler.pdf` | X. He, X. Zhuge, F. Dang, W. Xu, Z. Yang, "DeepScheduler: Enabling Flow-Aware Scheduling in Time-Sensitive Networking," IEEE INFOCOM, 2023. [Project page](https://people.gix.tsinghua.edu.cn/dangfan/publication/infocom23-deep-scheduler/) | 10 | 77 |
+| `gnn-nc.pdf` | F. Geyer, S. Bondorf, "DeepTMA: Predicting Effective Contention Models for Network Calculus using Graph Neural Networks," IEEE INFOCOM, 2019. [arXiv](https://arxiv.org/abs/1911.10522) | 9 | 79 |
+| `dl-tsn-scheduler.pdf` | F. Geyer, S. Bondorf, "Graph-based Deep Learning for Fast and Tight Network Calculus Analyses," *IEEE Transactions on Network Science and Engineering*, 2021. [Preprint](https://www.net.in.tum.de/fileadmin/bibtex/publications/papers/geyer2020tnse-preprint.pdf) | 13 + 2 | 97 |
+| `rl-tsn-scheduler.pdf` | X. He, X. Zhuge, F. Dang, W. Xu, Z. Yang, "DeepScheduler: Enabling Flow-Aware Scheduling in Time-Sensitive Networking," IEEE INFOCOM, 2023. [Project page](https://people.gix.tsinghua.edu.cn/dangfan/publication/infocom23-deep-scheduler/) | 10 | 93 |
 
 ## Reading of the AI-related articles
 

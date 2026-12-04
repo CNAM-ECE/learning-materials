@@ -2,7 +2,7 @@
 id: research-ethics
 title: Research ethics and scientific integrity
 sidebar_label: Research ethics and integrity
-description: Six-hour seminar on research ethics, scientific integrity and professional conduct (25 November 2026), with the notes of lesson 1.
+description: Six-hour seminar on research ethics, scientific integrity and professional conduct (25 November 2026), with the notes of lesson 1 and of the course supports on ethics, personal data and information security.
 ---
 
 # Research ethics and scientific integrity
@@ -125,6 +125,8 @@ The assessment asks for an ethics case study on the doctoral project. Questions 
 - **Precaution.** What happens when an admission decision is wrong in a safety-critical network? Which assumptions does the certificate rest on, and are they stated?
 - **Authorship.** Who contributed to each result, and how is the use of AI tools for code and writing declared?
 - **Responsibility.** Who is responsible for a reconfiguration that the controller accepted but that fails in the field?
+- **Data handling.** Which data is open, restricted or confidential (industrial testbed traces, partner configurations)? Where is it stored, encrypted and backed up, and what do the collaboration agreements allow to publish?
+- **Ethics review.** The project is outside the Jardé law (*hors RIPH*); if user studies or interviews are added, do they need a CER opinion, a consent form and an information notice?
 
 <details>
 <summary>Original handwritten pages (9 pages, French)</summary>
@@ -310,3 +312,47 @@ Breaching them exposes the institution and its head to criminal penalties.
 | Dissemination | Results published anonymously |
 | Rights | Access, rectification, erasure, restriction, objection, withdrawal of consent; contacts; complaint to the CNIL |
 | References | GDPR (Regulation (EU) 2016/679) and the French data protection act of 6 January 1978 |
+
+---
+
+## Course supports — information security for researchers
+
+Notes from the CISO's slides on good practice and basic security hygiene. The slides are marked for restricted internal use, so only the general practice is kept here; internal figures, services and contacts are left out.
+
+### Principles and threats
+
+- **Confidentiality, integrity, availability**, plus **traceability** (who did what, when and why).
+- Current threats: **ransomware** (files encrypted for ransom, often leaked or sold anyway) and **infostealers** (malware from pirated software, attachments or fake updates that exfiltrate passwords, API keys and session cookies). Usual motives range from fraud to espionage, which targets research specifically.
+- Attacks exploit people (**social engineering**) and bugs. With AI, vulnerabilities are found faster and exploits follow patches within hours; attackers move laterally, escalate privileges and go through suppliers (**supply chain**).
+- Most successful attacks start with **phishing**.
+
+### Research data
+
+- The researcher is the **custodian**, not the owner, of the data they produce: it belongs to the institution, which governs it. The researcher owns the knowledge published from it. Collaboration and funding agreements take precedence; read them before sharing anything.
+- Before publication nothing is public, so everything is protected. Data does not leave with you and does not go on a personal cloud. Beware informal collaborations, plagiarism and data corruption.
+- Classify data as **open**, **restricted** or **confidential** (personal or medical data, trade secrets, upcoming patents, third-party rights), and know where it is and who can access it.
+- Use institutional or partner tools for research, not personal drives. Free online tools (PDF converters, file scanners, generative AI) mean sending data to a third party: *if it's free, you are the product*.
+- Open data and FAIR: who holds the rights, who decides on access and retention, and what must be kept to reproduce the results.
+- The classic disaster: a doctoral student's unencrypted, unbacked-up laptop is stolen six months before the defence with three years of measurements.
+
+### Authentication
+
+- Factors: something you know, have or are; prefer **multi-factor authentication**.
+- Strength is the number of combinations to try: six lowercase letters fall in minutes. Use **at least 12 random characters** mixing cases, digits and symbols; change them when in doubt rather than on a fixed schedule.
+- **One password per account**, kept in a **password manager** (KeePassXC, audited by ANSSI), with a strong master password and a separate vault for personal accounts; never in the browser, in scripts or in an email.
+
+### Phishing
+
+Suspect requests to log in or give personal data, promises of gains or refunds, urgency and threats. Check the real sender address, confirm surprising messages through another channel, type URLs yourself, and distrust short links, QR codes, look-alike domains (a Cyrillic letter in place of a Latin one) and links whose text differs from their target. A URL can carry encoded personal data; when in doubt, ask the CISO before sending it anywhere.
+
+### Storage, backups and sharing
+
+- **Encrypt** laptops and removable drives (VeraCrypt, Cryptomator, PeaZip); disk encryption only protects data at rest. Losing the key loses the data.
+- Keep data on **three media in different places**; a backup keeps old versions, it is not a copy.
+- Never plug in an unknown USB device; encrypt data in transit (HTTPS, VPN, SSH).
+- Never send secrets in clear text; share them through a one-time link.
+- Emptying the trash does not erase files; wipe or destroy media before disposal (overwriting does not work on flash storage).
+
+### Daily practice
+
+Up-to-date antivirus and patches, a firewall, trusted Wi-Fi (eduroam) and the VPN, Bluetooth off when unused, a non-administrator daily account, automatic screen lock, least privilege, only trusted and needed software, personal and professional uses kept apart, and devices never left unattended. *Security is not a product you buy but procedures you follow*, and *research is public, its means, tools and data are not*.

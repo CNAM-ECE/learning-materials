@@ -140,3 +140,116 @@ The assessment asks for an ethics case study on the doctoral project. Questions 
 ![Page 9: protection committee and research protocol](/img/doctoral-training/research-ethics/page-09.jpg)
 
 </details>
+
+---
+
+## Course supports — lecture slides
+
+Notes from the slides handed out after the seminar (*Éthique de la recherche — intégrité scientifique et déontologie*, B. Arruabarrena, Cnam, laboratoire DICEN). They fill in what the handwritten notes of lesson 1 only sketch.
+
+### Why doctoral students are trained in ethics
+
+The doctorate decree of 25 May 2016 (article 3) requires every doctoral school to train its students in research ethics and scientific integrity. The course aims to make each student able to spot the ethical questions in their own project: the regulatory frame (Jardé law, GDPR), the ethics bodies (CPP, CER, IRB), the protection of participants, the handling of research data, and the prevention of misconduct.
+
+### Ethics, morality and professional conduct
+
+Ethics comes from the Greek *ethos* (customs, way of being). It is the branch of moral philosophy that looks for a **rational justification** of what is right or wrong, and more broadly asks *who do we want to be?*
+
+| | Given by | Question |
+| --- | --- | --- |
+| **Morality** | Society | What must I do? |
+| **Ethics** | Oneself | How should I live? |
+| **Professional conduct** | The profession | What does my profession prescribe? |
+
+### Schools of thought
+
+| School | Author | Idea | Example from the slides |
+| --- | --- | --- | --- |
+| Virtue ethics | Aristotle | The character of the designer: honesty, prudence, responsibility | Ethics training for engineers |
+| Deontology | Kant | Universal rules; human dignity is an absolute imperative | GDPR: absolute rights of persons |
+| Utilitarianism | Bentham, Mill | Judge actions by their consequences, maximise overall well-being | The trolley dilemma for autonomous cars |
+| Ethics of care | Gilligan | Relationships and vulnerability, against abstract algorithms | Content moderation and vulnerable people |
+| Ethics of responsibility | Jonas | Protect what is fragile; precaution; responsibility for past and future acts | |
+| Discourse ethics | Habermas | A symmetric, honest discussion with everyone concerned gives the best solution | |
+| Ethics triangle | Ricœur | Care for oneself, for others and for society; tension between convictions, responsibilities and dignity | |
+| Social justice | Rawls | How happiness is distributed matters, not only the total; look after the least advantaged first | |
+
+**An ethical stance** needs three conditions: **awareness** (the act is deliberate), **positive judgement** (it is tied to a positive value) and **justifying conviction** (one can say rationally why it is good).
+
+### Three dimensions of research ethics
+
+1. **Research with human participants**: protecting their rights (and those of the researchers and their employers).
+2. **Scientific integrity**: how the researcher behaves towards their results.
+3. **Social responsibility** of researchers and universities: the link between science and society.
+
+Science produces knowledge that is honest, demonstrated, reproducible and refutable, but it cannot answer the ethical questions it raises by itself, so it needs a frame.
+
+### Founding texts
+
+| Year | Text | Contribution |
+| --- | --- | --- |
+| 1947 | Nuremberg Code | First international text on the ethics of medical research |
+| 1964 | Declaration of Helsinki | Informed consent and information of participants |
+| 1988 | Huriet-Sérusclat law | Committees for the protection of persons in biomedical research |
+| 1997 | Oviedo Convention | Human rights against applications of biology and medicine |
+| 2015 | National charter for research integrity | Honesty, integrity, responsibility in research careers |
+| 2016 | Doctorate decree and Jardé law | Mandatory training; frame for research involving people |
+
+**Fundamental principles**: respect for persons (autonomy), beneficence, justice, integrity, non-maleficence (*primum non nocere*) and responsibility (retrospective and prospective). The six key principles of ethical research: maximise benefits and minimise risks; respect rights and dignity; voluntary and informed participation; integrity and transparency; clear responsibilities and accountability; independence, with unavoidable conflicts of interest declared.
+
+### The Jardé law and ethics bodies
+
+The Jardé law (in force since 2016) covers **research involving the human person** (RIPH) aimed at biological or medical knowledge, in three categories:
+
+| Category | Type of research |
+| --- | --- |
+| RIPH 1 | Interventional, with risks |
+| RIPH 2 | Interventional, minimal risks and constraints |
+| RIPH 3 | Non-interventional, no risk or constraint |
+
+Research outside this scope (much of the human and social sciences, and computer science) is *hors RIPH*.
+
+| Body | Role | Opinion |
+| --- | --- | --- |
+| **CPP** — committee for the protection of persons | Reviews RIPH protocols under the Jardé law | Mandatory |
+| **CER** — research ethics committee | Reviews projects outside the Jardé law | Advisory |
+| **CEEA** — animal experimentation ethics committees | Reviews research on animals | |
+| **IRB** — Institutional Review Board (US) | Validation now required by most international journals; registered with the OHRP | Gives an IRB number |
+
+National bodies: the federation of CERs, the CNCPP (coordination of CPPs), **Ofis** (French office for scientific integrity), the **CCNE** (national consultative ethics committee) and the CNREEA (animal experimentation).
+
+A committee reviews the methodology, the recruitment and selection of participants, their protection, the quality of the consent and information, and confidentiality. Funders and publishers may ask for the approval number; Horizon Europe and ANR projects must assess their ethical risks before applying.
+
+### Personal data and participants' rights
+
+Obligations under the GDPR: informed consent (free, specific, explicit), data minimisation and purpose limitation, privacy through anonymisation or pseudonymisation, transparency (notice or register), security and confidentiality, and the researcher's responsibility to document every processing step.
+
+Participants have the right to refuse and to withdraw at any time without prejudice, to be informed (purpose, risks and benefits, method, costs or payment, who processes their data), to confidentiality, to a contact person, and to the overall results. Their GDPR rights are **access, rectification, erasure, restriction and objection**; article 89 of the GDPR allows research derogations with appropriate safeguards. Ask the DPO and see the CNIL guidance.
+
+**Hosting research data.** Health data goes to certified health hosts; other data to the institution's own infrastructure or the open science services (Huma-Num, OPIDoR for FAIR data management plans, DoRANum, CNRS services).
+
+### Scientific integrity
+
+Since the research programming law of 24 December 2020, integrity is written into the Research Code (art. L. 211-2): research must be **honest and scientifically rigorous**, guaranteeing **impartiality** and **objectivity**, to keep society's trust. Reference texts run from the UNESCO recommendation (1974, revised 2017) through the Singapore Statement (2010), the national charter (2015) and the European Code of Conduct (ALLEA, 2017, revised 2023).
+
+What is at stake: **exemplarity** (research is a public service), **performance** (competitive funding demands guarantees) and **political trust** (rational collective choices rather than conspiracy thinking).
+
+The European Code rests on academic freedom, responsibility and competence, the demand for truth and critical thinking, and fairness in evaluations. Its main breaches are failures of **reliability**, **respect**, **honesty** and **accountability**.
+
+### Publication fraud
+
+The pressure to publish (more researchers, more papers each, bibliometric evaluation, funding, careers) fuels fraud. Retractions keep rising; two thirds to three quarters of them are due to fraud. Cases from the slides: J. Boldt (93 of 102 papers retracted) and Y. Fujii (183 of 200), where many co-authors did not know they were co-signing; and A. Wakefield's 1998 MMR–autism paper in *The Lancet*, built on an undeclared conflict of interest, retracted in 2010 after being cited over 600 times, with lasting damage to vaccination rates.
+
+| Misconduct | Definition |
+| --- | --- |
+| **Fabrication** | Inventing results and recording them as real |
+| **Falsification** | Manipulating materials, equipment or processes, or changing or omitting data without justification |
+| **Plagiarism** | Using others' work or ideas without citing the source. Copying is counterfeiting (civil or criminal liability); unacknowledged inspiration is *parasitism* (civil or disciplinary sanctions) |
+
+Questions to ask of a journal: who owns the published paper, how and at what cost it is accessible, how long the journal will last, and how transparent its review process is.
+
+**Conflicts of interest**: prior personal, family, political or professional links must not affect recruitment or the assessment of scientific quality. Declaring them and stepping aside prevents corruption.
+
+### Professional conduct of public servants
+
+The public service charter that applies to researchers sets out ten articles: respect for the law; dignity, impartiality, integrity and probity (with a duty of restraint in public); carrying out assigned tasks; professional secrecy and discretion; preventing conflicts of interest; limits on holding several jobs; limits on gifts and invitations; respect for persons and non-discrimination; secularism; and handling breaches of integrity.

@@ -253,3 +253,60 @@ Questions to ask of a journal: who owns the published paper, how and at what cos
 ### Professional conduct of public servants
 
 The public service charter that applies to researchers sets out ten articles: respect for the law; dignity, impartiality, integrity and probity (with a duty of restraint in public); carrying out assigned tasks; professional secrecy and discretion; preventing conflicts of interest; limits on holding several jobs; limits on gifts and invitations; respect for persons and non-discrimination; secularism; and handling breaches of integrity.
+
+---
+
+## Course supports — personal data in research
+
+Notes from the data protection officer's presentation and the two templates that came with it: a consent form and an information notice for collecting personal data.
+
+### What counts as personal data
+
+Any information that identifies a person **directly or indirectly**: a name, but also a recorded voice, an email or IP address, a photo, or an "anonymous" quotation precise enough to point to one person in a small town. A processing is lawful only if it rests on a **legal basis** and respects the **six principles** below.
+
+### Legal basis
+
+The legal basis must be chosen **before** processing starts and stated in the information given to participants; without one, no data may be collected, used or reused. Article 6 of the GDPR lists six bases (consent, contract, legal obligation, vital interests, public interest mission, legitimate interests). In research, two are used in practice:
+
+| Basis | When | Consequence |
+| --- | --- | --- |
+| **Consent** | Surveys, interviews, questionnaires | Must be express, free, specific and positive (an unticked box the person ticks), and can be withdrawn at any time; information notice and signed consent at collection |
+| **Public interest mission** | Research that falls within the institution's public mission, for example reusing surveys run by others | The processing must stay within that mission |
+
+### The six principles
+
+1. **Lawfulness, fairness and transparency**: the person is told the processing exists.
+2. **Purpose limitation**: explicit, legitimate purposes; no incompatible reuse.
+3. **Data minimisation**: only what is needed (an age band rather than a birth date; neutral free-text comments).
+4. **Accuracy**: inaccurate data is corrected or erased without delay.
+5. **Storage limitation**: keep identifying data no longer than needed, typically in three stores — an **active** base during analysis, an **intermediate** restricted base to defend results if challenged, and an **anonymised archive**.
+6. **Integrity and confidentiality**: technical and organisational security. A data breach (theft, loss, wrong recipient) must be notified to the CNIL **within 72 hours**.
+
+Breaching them exposes the institution and its head to criminal penalties.
+
+**Sensitive data** (ethnic origin, political, religious or philosophical opinions, union membership, genetic, biometric or health data, sex life or orientation) may not be processed in principle. Research is an exception with reinforced safeguards: a **privacy impact assessment** (PIA) prepared by the project lead together with the CISO and the DPO.
+
+### What a consent form contains
+
+- The scientific coordinators and the DPO as contacts, and the aim of the study.
+- The categories of data collected, the controller, the recipients and the retention period (in the template, two years after the last publication, then five years pseudonymised; anonymised as soon as identification is no longer needed).
+- The participant's GDPR rights and the right to complain to the CNIL.
+- The participant's declarations: free participation, time to think, withdrawal at any time without justification, informed of aims, benefits and drawbacks, possible audio or photo recording, pseudonymised or anonymised use in publications, restricted access to the data, and being told of any new information during the study.
+- Signatures of the participant (*lu, compris et approuvé*) and of the researcher.
+
+### What an information notice contains
+
+| Section | Content |
+| --- | --- |
+| Controller | Who runs the project; direct or indirect collection, and its source |
+| Purposes | Main aim; the type of collection (interview, recorded or not; questionnaire; logbook; GPS or connected device that can be switched off) |
+| Data collected | Only the categories ticked, sensitive ones included where they apply |
+| Legal basis | Public service mission or consent |
+| Free participation | Voluntary, withdrawal without consequence |
+| Confidentiality | Anonymisation, or pseudonymisation with a correspondence table held only by the project lead |
+| Recipients and transfers | Who receives the data; kept in France, in the EU, or outside the EU with a stated safeguard |
+| Retention | End of the active base, then archiving (in full if of scientific value, otherwise anonymised) |
+| Security | Who can access the data, contractual safeguards for providers, physical and logical measures |
+| Dissemination | Results published anonymously |
+| Rights | Access, rectification, erasure, restriction, objection, withdrawal of consent; contacts; complaint to the CNIL |
+| References | GDPR (Regulation (EU) 2016/679) and the French data protection act of 6 January 1978 |

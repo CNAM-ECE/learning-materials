@@ -18,11 +18,13 @@ A six-hour, French-language seminar on research ethics, scientific integrity and
 | Status | Attended; mandatory |
 | Assessment | Attendance (50%) and an ethics case study applied to the doctoral project (50%) |
 
-This summary merges the handwritten notes of the session with the three course supports: the lecture slides (B. Arruabarrena, Cnam, DICEN), the data protection officer's presentation with its consent form and information notice, and the CISO's slides on information security. Each topic appears once.
+This summary merges the handwritten notes of the session with the three course supports: the [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf) (B. Arruabarrena, Cnam, DICEN), the [data protection officer's presentation with its consent form and information notice](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/personal-data-consent-and-notice.docx), and the CISO's slides on information security. Each topic appears once. The materials are kept in the [doctoral-training repository](https://github.com/CNAM-ECE/doctoral-training/tree/main/courses/research-ethics).
 
 **Why the course exists.** The doctorate decree of 25 May 2016 (article 3) requires every doctoral school to train its students in research ethics and scientific integrity. The goal is to spot the ethical questions in one's own project: publication policy, social consequences, regulation, ethics bodies, participants, data and misconduct.
 
 ## 1. Ethics, morality and professional conduct
+
+*Source: [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf), definitions and terminology.*
 
 Ethics (from *ethos*, customs) is the branch of moral philosophy that asks for a **rational justification** of what is right or wrong, and more broadly *who do we want to be?* It bears on the decisions taken about research.
 
@@ -35,6 +37,8 @@ Ethics (from *ethos*, customs) is the branch of moral philosophy that asks for a
 Responsibility lies with whoever decides or acts, engineers included: weigh the important risks **before** acting.
 
 ## 2. Ways of reasoning
+
+*Source: [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf), schools of thought and contemporary approaches.*
 
 | School | Author | Idea | Example |
 | --- | --- | --- | --- |
@@ -51,6 +55,8 @@ Responsibility lies with whoever decides or acts, engineers included: weigh the 
 
 ## 3. Research ethics: scope and principles
 
+*Source: [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf), founding texts and fundamental principles.*
+
 Science produces honest, demonstrated, reproducible and refutable knowledge, but cannot answer its own ethical questions, so it needs a frame with three dimensions: **protecting human participants**, **scientific integrity**, and the **social responsibility** of researchers and universities.
 
 | Year | Founding text | Contribution |
@@ -66,6 +72,8 @@ Science produces honest, demonstrated, reproducible and refutable knowledge, but
 
 ## 4. Regulation and ethics bodies
 
+*Source: [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf), Jardé law and ethics bodies.*
+
 The **Jardé law** (2016) covers research involving the human person (**RIPH**) aimed at biological or medical knowledge: RIPH 1 (interventional, with risks), RIPH 2 (minimal risks), RIPH 3 (non-interventional). Most human-science and computer-science research is *hors RIPH*.
 
 | Body | Scope | Opinion |
@@ -79,6 +87,8 @@ National bodies: federation of CERs, CNCPP, **Ofis** (scientific integrity), **C
 
 ## 5. Personal data
 
+*Sources: [data protection presentation, consent form and information notice](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/personal-data-consent-and-notice.docx); [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf), participants' rights and data hosting.*
+
 **Personal data** is anything that identifies someone directly or indirectly: a name, voice, email or IP address, photo, or a quotation precise enough to point to one person.
 
 **Legal basis**, chosen before processing and stated to participants. In research, either **consent** (express, free, specific, positive, withdrawable at any time) for surveys and interviews, or a **public interest mission** for work within the institution's mission.
@@ -87,9 +97,11 @@ National bodies: federation of CERs, CNCPP, **Ofis** (scientific integrity), **C
 
 **Participants' rights**: refuse and withdraw without prejudice; be informed of aims, risks, method, costs and the overall results; confidentiality; a contact person; access, rectification, erasure, restriction and objection (with research derogations under GDPR art. 89). Prefer anonymisation or pseudonymisation, and host data on certified health hosts or institutional and open-science services (Huma-Num, OPIDoR, DoRANum).
 
-**Paperwork.** The **consent form** lists contacts, aim, data categories, controller, recipients, retention (e.g. two years after the last publication, then five years pseudonymised) and rights, then the participant's declarations (free participation, time to think, withdrawal, possible recording, anonymised use in publications) and both signatures. The **information notice** covers controller, purposes and collection method, data categories ticked, legal basis, free participation, anonymisation or pseudonymisation, recipients and transfers, retention, security measures, dissemination, rights and references (GDPR, French act of 1978).
+**Paperwork.** The [consent form and information notice templates](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/personal-data-consent-and-notice.docx) set out what to give participants. The **consent form** lists contacts, aim, data categories, controller, recipients, retention (e.g. two years after the last publication, then five years pseudonymised) and rights, then the participant's declarations (free participation, time to think, withdrawal, possible recording, anonymised use in publications) and both signatures. The **information notice** covers controller, purposes and collection method, data categories ticked, legal basis, free participation, anonymisation or pseudonymisation, recipients and transfers, retention, security measures, dissemination, rights and references (GDPR, French act of 1978).
 
 ## 6. Scientific integrity and misconduct
+
+*Source: [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf), scientific integrity, publication fraud and professional conduct.*
 
 Integrity is in the Research Code since 2020 (art. L. 211-2): research must be **honest and rigorous**, impartial and objective, to keep society's trust. References run from UNESCO (1974, 2017) and the Singapore Statement (2010) to the European Code of Conduct (ALLEA, 2017, revised 2023), built on academic freedom, competence, critical thinking and fairness. What is at stake: exemplarity, competitive funding and public trust.
 

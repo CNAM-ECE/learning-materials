@@ -18,7 +18,7 @@ A six-hour, French-language seminar on research ethics, scientific integrity and
 | Status | Attended; mandatory |
 | Assessment | Attendance (50%) and an ethics case study applied to the doctoral project (50%) |
 
-This summary merges the handwritten notes of the session with the three course supports: the [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf) (B. Arruabarrena, Cnam, DICEN), the [data protection officer's presentation with its consent form and information notice](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/personal-data-consent-and-notice.docx), and the CISO's slides on information security. Each topic appears once. The materials are kept in the [doctoral-training repository](https://github.com/CNAM-ECE/doctoral-training/tree/main/courses/research-ethics).
+This summary merges the handwritten notes of the session with the three course supports: the [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf) (B. Arruabarrena, Cnam, DICEN), the [data protection officer's presentation with its consent form and information notice](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/personal-data-consent-and-notice.docx), and the [CISO's slides on information security](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/information-security-slides.pdf). Each topic appears once. The materials are kept in the [doctoral-training repository](https://github.com/CNAM-ECE/doctoral-training/tree/main/courses/research-ethics).
 
 **Why the course exists.** The doctorate decree of 25 May 2016 (article 3) requires every doctoral school to train its students in research ethics and scientific integrity. The goal is to spot the ethical questions in one's own project: publication policy, social consequences, regulation, ethics bodies, participants, data and misconduct.
 
@@ -120,7 +120,7 @@ Publish-or-perish pressure fuels fraud and retractions (Boldt, Fujii: co-authors
 
 ## 7. Information security for research
 
-*General practice only; the CISO's slides are restricted, so internal figures, services and contacts are left out.*
+*Source: [information security slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/information-security-slides.pdf), good practice and basic security hygiene.*
 
 - **Pillars**: confidentiality, integrity, availability, plus traceability. Main threats: ransomware, infostealers, social engineering and phishing (where most successful attacks start), fast exploitation of bugs, supply-chain attacks, and espionage aimed at research.
 - **Research data** belongs to the institution; the researcher is its custodian. Nothing is public before publication, nothing goes on a personal cloud or leaves with you, and agreements decide what can be shared. Classify data as open, restricted or confidential; free online tools and generative AI mean handing data to a third party.

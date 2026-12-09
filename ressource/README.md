@@ -16,8 +16,6 @@ Every paragraph that carries an argument receives one margin note, in blue Helve
 
 Reference lists, acknowledgements and author biographies are not annotated.
 
-In `dl-tsn-scheduler.pdf`, two pages are inserted after page 3 ("13 + 2" pages in the table below). The first shows the building blocks of a graph neural network (message, aggregate, update, propagate) and maps them to Eqs. (1)–(4) of Section 3.1. The second shows the gated recurrent unit (GRU) cell of the GGNN and maps its gates to Eqs. (6)–(10). It also notes that the paper's text swaps the names of the reset and update gates. The figures are taken from G. Futia, "Understanding the Building Blocks of Graph Neural Networks (Intro)", *TDS Archive*, and A. Gupta, "All about Gated Recurrent Units (GRUs)", *Medium*; neither page is part of the article.
-
 ## Contents
 
 | File | Article | Pages | Margin notes |
@@ -35,7 +33,8 @@ In `dl-tsn-scheduler.pdf`, two pages are inserted after page 3 ("13 + 2" pages i
 
 The last three articles address the use of learning in deterministic networking, the subject of research question RQ-L5 in the literature review.
 
-- **DeepTMA** (`gnn-nc.pdf`) and its journal extension (`dl-tsn-scheduler.pdf`) keep network calculus in control: a graph neural network predicts which tandem decomposition the Tandem Matching Analysis (TMA) should use, and the bound is then computed by the analysis itself, so it remains provably valid. The prediction replaces the exhaustive search over 2^(n−1) decompositions per tandem, with a relative error to TMA below 6 % (conference version) and 12 % (journal version), and execution times up to four orders of magnitude shorter. The journal version also uses the prediction for arrival bounding and shows that the service rate is the feature that drives the choice of cuts. Despite its file name, `dl-tsn-scheduler.pdf` is not a scheduler.
+- **DeepTMA** (`gnn-nc.pdf`) and its journal extension (`dl-tsn-scheduler.pdf`) keep network calculus in control: a graph neural network predicts which tandem decomposition the Tandem Matching Analysis (TMA) should use, and the bound is then computed by the analysis itself, so it remains provably valid. The prediction replaces the exhaustive search over 2^(n−1) decompositions per tandem, with a relative error to TMA below 6 % (conference version) and 12 % (journal version), and execution times up to four orders of magnitude shorter. The journal version also uses the prediction for arrival bounding and shows that the service rate is the feature that drives the choice of cuts. 
+
 - **DeepScheduler** (`rl-tsn-scheduler.pdf`) learns, with deep reinforcement learning, which flow to schedule next and on which route for IEEE 802.1Qbv; time slots are then assigned by an earliest-valid-slot rule inside the centralised network configuration (CNC). It is fast and improves schedulability, but it gives no formal delay bound and generalises poorly to networks larger than those seen in training.
 
 The contrast between the two approaches, learning a decision inside a formal analysis versus learning the configuration itself, is the main point carried into the survey.

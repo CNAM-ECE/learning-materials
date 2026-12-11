@@ -205,7 +205,11 @@ For a wide-sense increasing $\alpha$ with $\alpha(0) = 0$, the following are equ
 3. $\alpha \oslash \alpha = \alpha$ (min-plus deconvolution). One direction step by step: $(\alpha \oslash \alpha)(t) = \sup_{u \ge 0}\{\alpha(t+u) - \alpha(u)\}$, and sub-additivity gives $\alpha(t+u) - \alpha(u) \le \alpha(t)$, so $(\alpha \oslash \alpha)(t) \le \alpha(t)$.
 4. $\alpha = \bar\alpha$: it is its own sub-additive closure, already a good function.
 
-**Why it matters: the greedy source.** A source that always sends as much as allowed has $R(t) = \alpha(t)$. For this flow to satisfy its own arrival curve, $\alpha(t) - \alpha(s) \le \alpha(t - s)$; with $u = t - s$, $\alpha(s + u) \le \alpha(s) + \alpha(u)$. So the arrival curves that a greedy source can achieve are exactly the good functions.
+:::note[Why it matters: the greedy source]
+
+A source that always sends as much as allowed has $R(t) = \alpha(t)$. For this flow to satisfy its own arrival curve, $\alpha(t) - \alpha(s) \le \alpha(t - s)$; with $u = t - s$, $\alpha(s + u) \le \alpha(s) + \alpha(u)$. So the arrival curves that a greedy source can achieve are exactly the good functions.
+
+:::
 
 ### Lemma 1.2.3: arrival curve as a min-plus inequality
 

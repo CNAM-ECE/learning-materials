@@ -112,7 +112,11 @@ is a service curve for flow 1. This is a whole family of service curves.
 - $\theta = T + \dfrac{b_2}{R}$: the latency needed to serve the burst of the other flow first; afterwards the slope is $R - r_2$, the rate left once flow 2 takes its rate.
 - $\theta' = T + \dfrac{b_1 + b_2}{R}$: a curve that jumps to $b_1$ later.
 
-**Warning.** The pointwise minimum or maximum of these service curves is not a service curve: one $\theta$ must be chosen, and the best one depends on what is computed.
+:::warning[Warning]
+
+The pointwise minimum or maximum of these service curves is not a service curve: one $\theta$ must be chosen, and the best one depends on what is computed.
+
+:::
 
 ### Burstiness cascades
 

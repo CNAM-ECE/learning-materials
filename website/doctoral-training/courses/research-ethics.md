@@ -20,7 +20,11 @@ A six-hour, French-language seminar on research ethics, scientific integrity and
 
 **Sources**, kept in the [doctoral-training repository](https://github.com/CNAM-ECE/doctoral-training/tree/main/courses/research-ethics): the handwritten notes; the [lecture slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/research-ethics-slides.pdf) (B. Arruabarrena, Cnam), sections 1–4 and 6; the [data protection presentation and templates](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/personal-data-consent-and-notice.docx), section 5; the [information security slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/research-ethics/information-security-slides.pdf), section 7.
 
-**Why the course exists.** The doctorate decree of 25 May 2016 (art. 3) makes this training mandatory. The goal: spot the ethical questions in one's own project.
+:::note[Why the course exists]
+
+The doctorate decree of 25 May 2016 (art. 3) makes this training mandatory. The goal: spot the ethical questions in one's own project.
+
+:::
 
 ## 1. Ethics, morality and professional conduct
 
@@ -101,7 +105,11 @@ Publish-or-perish pressure fuels fraud (Boldt, Fujii, Wakefield). Check journals
 - **Phishing**: check the real sender, confirm by another channel, distrust short links and QR codes.
 - **Storage**: encrypt devices, keep three copies, no unknown USB keys, wipe media before disposal.
 
-*Research is public; its means, tools and data are not.*
+:::tip[Key idea]
+
+Research is public; its means, tools and data are not.
+
+:::
 
 ## Preparing the case study
 

@@ -20,7 +20,11 @@ French-language coaching to explain one's thesis to a broad audience, in prepara
 
 **Sources**, kept in the [doctoral-training repository](https://github.com/CNAM-ECE/doctoral-training/tree/main/courses/thesis-180s): the [webinar 1 slides](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/thesis-180s/webinar-1-slides.pdf); sheets [1](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/thesis-180s/sheet-1-why-share-research.pdf), [2](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/thesis-180s/sheet-2-mt180-competition.pdf), [3](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/thesis-180s/sheet-3-start-from-the-audience.pdf) and [4](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/thesis-180s/sheet-4-define-your-objective.pdf), matching sections 1–4; Sorbonne Université's [competition presentation](https://github.com/CNAM-ECE/doctoral-training/blob/main/courses/thesis-180s/mt180-2027-competition-presentation.pdf), section 2.
 
-**Common thread.** Substance and form are built together, around the audience. Webinar 1: *why* and *for what effect*. Webinar 2: *for whom* and *how*.
+:::note[Common thread]
+
+Substance and form are built together, around the audience. Webinar 1: *why* and *for what effect*. Webinar 2: *for whom* and *how*.
+
+:::
 
 ## 1. Why share research
 

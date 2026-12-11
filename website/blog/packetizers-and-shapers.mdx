@@ -150,7 +150,11 @@ The bucket is a single counter replenished at rate $r$ up to $b$. A packet waiti
 
 *Proof with a damper.* Replace the PGS by a **damper** that holds every packet until exactly $d$ after it entered $S$, $d$ being the worst-case delay through $S$ (causal because $d$ is at least that delay). The damper's output is the input shifted by $d$, so it is $\alpha$-smooth and packetized: the damper is a packetized shaper. By maximality of the PGS, the flow delayed by $d$ is never earlier than the reshaped flow. Eventually the final output is the initial input delayed by a constant.
 
-**Why it matters.** In a ring where every flow crosses $k$ hops, burstiness cascades and the delay bound blows up near a critical utilisation. A per-flow re-shaper at every node, such as a TBF, removes the cascade and keeps the bounds small up to full utilisation. Per-flow reshaping needs one FIFO queue per flow; the radical solution is the **interleaved regulator**, covered in [the max-plus post](/blog/max-plus-and-interleaved-regulators).
+:::note[Why it matters]
+
+In a ring where every flow crosses $k$ hops, burstiness cascades and the delay bound blows up near a critical utilisation. A per-flow re-shaper at every node, such as a TBF, removes the cascade and keeps the bounds small up to full utilisation. Per-flow reshaping needs one FIFO queue per flow; the radical solution is the **interleaved regulator**, covered in [the max-plus post](/blog/max-plus-and-interleaved-regulators).
+
+:::
 
 <HandwrittenPages set="nc-lectures" pages="21-23,38-55" title="course slides 21–23 and 38–55, packetizer and shapers" pdf="https://github.com/CNAM-ECE/network-calculus/blob/main/docs/courses/network-calculus/course%20lectures.pdf" />
 

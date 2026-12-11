@@ -60,9 +60,13 @@ Gabrièle Lienhard (2nd prize Alliance, 1st prize Paris, 2026) shared her experi
 
 ## 3. Start from the audience
 
-> Popularising is not explaining what is in your head: it is changing what is in your audience's head.
+:::note[Key idea]
+
+Popularising is not explaining what is in your head: it is changing what is in your audience's head.
 
 *Adapted from Larry McEnerney's* [The Craft of Writing Effectively](https://www.youtube.com/watch?v=vtIzMaLkCaM).
+
+:::
 
 Starting from what I know gives a correct talk built for myself; starting from the audience (who, what they know, what effect I want, what interests them) gives a talk that engages. Three ideas: **value lives in the audience**; **it is not interested a priori**; **put yourself in its place**.
 
@@ -89,7 +93,11 @@ Posing a problem that matters first is the recommended move, but not a rule. Oth
 
 **What to repeat**: the stake and the question first, then the method in one idea, then the result if any; give up the rest. **What to feel**: curiosity, emotion, wanting to think or act.
 
-> "At the end of my 180 seconds, my audience will be able to repeat … and will have felt …"
+:::tip[Objective template]
+
+"At the end of my 180 seconds, my audience will be able to repeat … and will have felt …"
+
+:::
 
 One idea in one sentence, phrased for the audience ("repeat why a wind turbine sometimes produces less so the farm produces more", not "present my method"), and checkable at the end.
 

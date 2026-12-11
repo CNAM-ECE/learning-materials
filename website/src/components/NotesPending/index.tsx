@@ -26,9 +26,6 @@ export default function NotesPending({status, date}: Props): ReactNode {
   const held = status === 'Completed';
   return (
     <div className="notes-pending" role="note">
-      <div className="notes-pending__icon" aria-hidden="true">
-        {held ? '📝' : '🗓️'}
-      </div>
       <div>
         <div className="notes-pending__title">
           {held ? 'Notes still to be written up' : 'Notes will follow the session'}
@@ -41,7 +38,6 @@ export default function NotesPending({status, date}: Props): ReactNode {
         <ul className="notes-pending__steps">
           {stepsFor(status).map((s) => (
             <li key={s.label} className={`notes-pending__step notes-pending__step--${s.state}`}>
-              {s.state === 'done' ? '✓ ' : ''}
               {s.label}
             </li>
           ))}

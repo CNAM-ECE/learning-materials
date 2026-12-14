@@ -6,12 +6,11 @@ Learning materials for the doctoral thesis *Certified Dynamic Reconfiguration of
 
 Time-Sensitive Networking (TSN) guarantees worst-case latency only for a configuration that has been fixed and verified offline. Reconfiguring such a network online, to admit new flows, migrate existing ones or recover from a link fault, requires a fast and sound argument that every admitted flow still meets its deadline. Deterministic network calculus provides that argument [1, 2]: from an upper envelope on what each flow may send (the *arrival curve*) and a lower envelope on what each network element guarantees (the *service curve*), it derives delay and backlog bounds that hold for every admissible trajectory.
 
-The material is organised in three parts. The **website** develops the theory from the min-plus algebra to its use as a certificate for TSN reconfiguration, in a sequence of research notes, and records the doctoral training. The **article** is the survey manuscript that consolidates this reading. The **ressource** folder holds the articles read for both, annotated paragraph by paragraph. The state of the art is tracked in a shared [literature review spreadsheet](https://docs.google.com/spreadsheets/d/1jbG-N9UpTw_vmJzJUMY6U7wN4mEwk8g2QfGTYSZxOZc/edit?gid=442894160#gid=442894160), which states the research questions and records, for each paper, its venue, TSN mechanism, network view and use of artificial intelligence.
+The material is organised in two parts. The **website** develops the theory from the min-plus algebra to its use as a certificate for TSN reconfiguration, in a sequence of research notes, and records the doctoral training. The survey manuscript that consolidates this reading is developed in a separate private repository. The **ressource** folder holds the articles read for both, annotated paragraph by paragraph. The state of the art is tracked in a shared [literature review spreadsheet](https://docs.google.com/spreadsheets/d/1jbG-N9UpTw_vmJzJUMY6U7wN4mEwk8g2QfGTYSZxOZc/edit?gid=442894160#gid=442894160), which states the research questions and records, for each paper, its venue, TSN mechanism, network view and use of artificial intelligence.
 
 ## Repository structure
 
 ```
-├── article/        Survey manuscript (LaTeX, IEEEtran journal class)        → article/README.md
 ├── ressource/      Annotated articles (PDF, highlights and margin notes)    → ressource/README.md
 ├── website/        Docusaurus site: research notes, doctoral training,     → website/README.md
 │                   reference pages, React components and site configuration
@@ -20,7 +19,6 @@ The material is organised in three parts. The **website** develops the theory fr
 
 | Part | Content | Documentation |
 | :--- | :--- | :--- |
-| Survey article | Manuscript for *IEEE Communications Surveys & Tutorials* on network calculus for TSN | [article/README.md](article/README.md) |
 | Annotated articles | Eight articles and standards documents with colour-coded highlights and one margin note per paragraph | [ressource/README.md](ressource/README.md) |
 | Website | Research understanding (42 posts in six topics), doctoral training, reference pages | [website/README.md](website/README.md) |
 

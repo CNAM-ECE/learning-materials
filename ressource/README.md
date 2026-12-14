@@ -1,6 +1,6 @@
 # Annotated articles
 
-Articles and standards documents read for the research notes and the survey, kept as annotated PDF files. It is part of the [Network Calculus Notes](../README.md) repository. The *From the articles* sections of the [website](../website/README.md) posts expand these annotations, and the [survey article](../article/README.md) cites them.
+Articles and standards documents read for the research notes and the survey, kept as annotated PDF files. It is part of the [Network Calculus Notes](../README.md) repository. The *From the articles* sections of the [website](../website/README.md) posts expand these annotations, and the survey article cites them.
 
 ## Annotation convention
 

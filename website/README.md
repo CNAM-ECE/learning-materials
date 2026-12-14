@@ -1,6 +1,6 @@
 # Website
 
-Source of the [Docusaurus](https://docusaurus.io) site published at <https://cnam-ece.github.io/learning-materials/>. It is part of the [Network Calculus Notes](../README.md) repository: the site develops the theory behind the [survey article](../article/README.md) and draws its *From the articles* sections from the [annotated articles](../ressource/README.md).
+Source of the [Docusaurus](https://docusaurus.io) site published at <https://cnam-ece.github.io/learning-materials/>. It is part of the [Network Calculus Notes](../README.md) repository: the site develops the theory behind the survey article and draws its *From the articles* sections from the [annotated articles](../ressource/README.md).
 
 ## Sections
 
